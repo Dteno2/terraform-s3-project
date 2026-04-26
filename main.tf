@@ -5,4 +5,3 @@ resource "aws_s3_bucket" "my_bucket"  {
         Name = "NDABucket"
         Environment = "Dev"
     }
-}
